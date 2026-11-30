@@ -1,0 +1,7 @@
+services:
+  web:
+    image: devops-training-app:v2
+    container_name: compose-web
+    ports:
+      - "8084:80"
+    restart: unless-stopped
